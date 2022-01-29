@@ -1,0 +1,28 @@
+**2. Conceptual Design **
+
+----
+
+//2.1 Establishing Functions// 
+
+
+----
+
+Table 1.
+
+| SI.no | Functions |
+| 01. | Stores the ball in the container |
+| 02. | Ball releasing |
+| 03. | Indicates the ball passing |
+| 04. | While launching ball LED glows |
+| 05. | Speed Variation |
+| 06. | Rotation speed | 
+| 07. | Launching distance | 
+
+
+----
+
+//2.2 Function Tree//
+
+
+----
+
