@@ -7,13 +7,14 @@
 Table 1.
 
 | SI.no | Functions |
-| 01. | Stores the ball in the container |
-| 02. | Ball releasing |
-| 03. | Indicates the ball passing |
-| 04. | While launching ball LED glows |
-| 05. | Speed Variation |
-| 06. | Rotation speed | 
-| 07. | Angle adjuster | 
+| 01. | Balls |
+| 02. | Stores the ball in the container |
+| 03. | Ball releasing pipes |
+| 04. | Indicates the ball passing |
+| 05. | While launching ball LED glows |
+| 06. | Speed Variation |
+| 07. | Rotation speed | 
+| 08. | Angle adjuster | 
 
 
 ----
@@ -31,12 +32,14 @@ Table 1.
     //2.3 Morphological charts // 
 
 
-  |Sl .No| functions | means 1 | means 2 |
-  | 1 | Tennis ball container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ssss.jpg|]] |
-  | 2 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
-  | 3 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
-  | 4 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
-  | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
+  |SI .No| functions | means 1 | means 2 |
+  | 1 | Balls |
+  | 2 | Tennis ball container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ssss.jpg|]] |
+  | 3 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
+  | 4 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
+   | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
+  | 6 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
+  
 
 ----
 
