@@ -39,6 +39,6 @@ Table 1.
   | 3 | Ball releasing to pipe | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
    | 4 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
   | 5 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
-  | 6 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
+  | 6 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster222.jpg|]] |
 ----
 
