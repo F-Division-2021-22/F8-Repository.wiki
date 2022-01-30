@@ -34,7 +34,8 @@ Table 1.
   |Sl .No| functions | means 1 | means 2 |
   | 1 | Tennis ball container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ssss.jpg|]] |
   | 2 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
-  | 3 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] |
+  | 3 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
+  | 4 | Speed variation |
 
 ----
 
