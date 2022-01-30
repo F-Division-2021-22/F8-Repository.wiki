@@ -24,5 +24,16 @@ Table 1.
 [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Screenshot_20220128-180930_Drive.jpg|]]
 
 
+
+
+
+
+    //2.3 Morphologycal charts // 
+
+
+  |Sl .No| functions | means 1 | means 2 | means 3 |
+  | 1 | 
+
+
 ----
 
