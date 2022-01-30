@@ -39,7 +39,7 @@ Table 1.
   | 4 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
    | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
   | 6 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
-  | 7 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
+  | 7 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
 
 ----
 
