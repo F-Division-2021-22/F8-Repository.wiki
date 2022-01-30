@@ -1,0 +1,20 @@
+3.1) Weightage Of the Objectives 
+
+
+----
+
+Table 1.1
+| Objectives | Weightage | 
+| Aesthetics | 04 |
+| Cost | 06 |
+| Installation | 08 |
+| Safety | 05 |
+| Ease of use | 09 |
+| Maintenance | 5 |
+| Space | 01 |  
+
+
+----
+
+3.2) Concepts Design
+ 
