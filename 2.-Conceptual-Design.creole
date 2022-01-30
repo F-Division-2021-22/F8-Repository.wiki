@@ -13,7 +13,7 @@ Table 1.
 | 04. | While launching ball LED glows |
 | 05. | Speed Variation |
 | 06. | Rotation speed | 
-| 07. | Launching distance | 
+| 07. | Angle adjuster | 
 
 
 ----
