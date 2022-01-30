@@ -33,11 +33,45 @@ c) Design 3
 
 ----
 d) Design 4
-| [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220128-WA0009.jpg|]] |
+| [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/77777777.jpg|]] |
 
 ----
 d) Design 5
-| 
+| [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220128-WA0009.jpg|]] |
+
+
+----
+
+3.3) Pugh Charts
+
+----
+Table 1.2 
+----
+
+| Objectives Functions | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
+| Aesthetics | 4 | + | ++ | Datum | + | 0 |
+| Cost | 6 | + | -- | Datum | +- | + |
+| Installation | 8 | ++ | + | Datum | + | + |
+| Safety | 5 | + | ++ | Datum | + | + |
+| Ease of Use | 9 | + | + | Datum | + | + |
+| Maintenance | 5 | - | + | Datum | - | - |
+| Space | 1 | - | - |   | + | - |
+| Score (+) |  | 40 | 41 |  | 33 | 28 |
+| Score (-) |  | -6 | -13 |  | -11 | -10 |
+| Total |   |34 | 28 | 0 | 22 | 18 |
+
+
+----
+
+
+3.4) Finalized Design
+ 
+----
+
+ | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220129-WA0004.jpg|]] |
+
+
+
 
 
 
