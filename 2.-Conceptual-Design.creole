@@ -33,13 +33,13 @@ Table 1.
 
 
   |SI .No| functions | means 1 | means 2 |
-  | 1 | Balls | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ping%20pong%20ball.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/table%20tennis%20ball%201.jpg|]] | 
-  | 2 | Tennis ball container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ssss.jpg|]] |
-  | 3 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
-  | 4 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
-   | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
-  | 6 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
-  | 7 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
+  | 1 | Tennis ball in container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ping%20pong%20ball.jpg|]] | 
+  | 2 | Ball container |  [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | 
+  | 3 | Detecting ball passing |  [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] | 
+  | 3 | Ball releasing to pipe | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
+   | 4 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
+  | 5 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
+  | 6 | Angle adjuster | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Angle%20adjuster.jpg|]] |
 
 ----
 
