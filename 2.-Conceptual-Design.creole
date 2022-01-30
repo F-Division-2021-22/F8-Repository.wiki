@@ -33,7 +33,7 @@ Table 1.
 
 
   |SI .No| functions | means 1 | means 2 |
-  | 1 | Tennis ball in container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ping%20pong%20ball.jpg|]] | 
+  | 1 | Tennis ball in container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ping%20pong%20ball.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/table%20tennis%20ball%201.jpg|]] | 
   | 2 | Ball container |  [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | 
   | 3 | Detecting ball passing |  [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] | 
   | 3 | Ball releasing to pipe | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
