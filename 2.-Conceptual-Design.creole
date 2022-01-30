@@ -36,7 +36,7 @@ Table 1.
   | 2 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%2011111111111111111111.jpg|]] |
   | 3 | Indicating Sensors | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/DDDDDDD.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ultrasonic%20sensors.jpg|]] |
   | 4 | Speed variation | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/motor-1.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/Speed-Control-of-DC-Motor.jpg|]] |
-  | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | 
+  | 5 | LED bulb | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/small-led-light-bulbs-500x500.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/led%202%20(1).jpg|]] |
 
 ----
 
