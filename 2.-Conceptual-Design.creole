@@ -33,7 +33,7 @@ Table 1.
 
   |Sl .No| functions | means 1 | means 2 |
   | 1 | Tennis ball container | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ball%20machine.jpg|]] | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/ssss.jpg|]] |
-  | 2 | Indicate the ball passing | 
+  | 2 | Ball releasing motor | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/download%20(2).jpg|]] |
 
 ----
 
