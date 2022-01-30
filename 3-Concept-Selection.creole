@@ -1,4 +1,4 @@
-3.1) Weightage Of the Objectives 
+3.1)// Weightage Of the Objectives //
 
 
 ----
@@ -16,7 +16,7 @@ Table 1.1
 
 ----
 
-3.2) Concepts Design
+3.2) //Concepts Design//
 
 
 ----
@@ -42,7 +42,7 @@ d) Design 5
 
 ----
 
-3.3) Pugh Charts
+3.3) //Pugh Charts//
 
 ----
 Table 1.2 
@@ -64,7 +64,7 @@ Table 1.2
 ----
 
 
-3.4) Finalized Design
+3.4)// Finalized Design//
  
 ----
 
