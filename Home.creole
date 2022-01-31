@@ -1,6 +1,6 @@
  Welcome to the KLE-F8 ENGINEERING EXPLORATIONAL LAB 
  
-Staff Incharge : Prof. Sandeep Kudal
+Mentor : Prof. Sandeep Kudal
 
  | Sr.no | Name | Branch | Address | Hobbies | Interested | Photo |
  | 01. | V R Bhavyashree Gowda | Chemical | Madhugiri(tq), Tumukar(di), | Reading books | Learning the history |[[https://github.com/Think-Practically/KLE-F8/blob/main/IMG-20220108-WA0004.jpg|]]
