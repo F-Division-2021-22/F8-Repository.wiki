@@ -111,8 +111,8 @@ The semi-automated machine will be less weighted and the size of the machine 4*3
 | SI.no | Functions |
 | 01. | Store the ball |
 | 02. | Indicate the ball passing |
-| 04. | Machine can detect the different angles and different pitches |
-| 05. | Rotation speed |
+| 03. | Machine can detect the different angles and different pitches |
+| 04. | Rotation speed |
 
 ----
 
