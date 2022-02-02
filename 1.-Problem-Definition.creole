@@ -47,7 +47,7 @@
 | 01. | Weight of the machine | It should be carried and transportable |
 | 02. | No. of Operations | The machine should work for 10 times |
 | 03. | Cost of the machine | Machine can be prepared by less budget |
-| 04. | No. of balls throughs | The machine should be through 5 Balls per minute |
+| 04. | No. of balls throughs | The machine should be throw 5 Balls per minute |
 | 05. | Materials to be used | Light weighted and Non-toxic materials |
 
 ----
@@ -90,7 +90,7 @@ Design of the semi-automatic table tennis launcher machine will be transportable
 | 02. | Size of the machine should be 4*3(feet) |
 | 03. |  Cost of the machine should be within 4000rs |
 | 04. | The should work for continuously | 
-| 05. | The machine should be throughs 5 balls per/min |
+| 05. | The machine should be throw 5 balls per/min |
 | 06. | Maximum weight of machine should be less than 4kg |
 | 07. | It must be made of non-poisonous or non-toxic materials |
 
@@ -100,7 +100,7 @@ Design of the semi-automatic table tennis launcher machine will be transportable
 
 ----
 
-The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be 4000rs and it work continuously, machine will throughs the 5 balls per minute it is made by non-poisons or non-toxic materials. 
+The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be 4000rs and it work continuously, machine will throw the 5 balls per minute it is made by non-poisons or non-toxic materials. 
 
 ----
 
