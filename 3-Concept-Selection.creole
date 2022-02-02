@@ -50,15 +50,15 @@ Table 1.2
 
 | Objectives Functions | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
 | Aesthetics | 4 | + | ++ | Datum | + | 0 |
-| Cost | 6 | + | -- | Datum | +- | + |
+| Cost | 6 | + | -- | Datum | - | + |
 | Installation | 8 | ++ | + | Datum | + | + |
 | Safety | 5 | + | ++ | Datum | + | + |
 | Ease of Use | 9 | + | + | Datum | + | + |
 | Maintenance | 5 | - | + | Datum | - | - |
-| Space | 1 | - | - |   | + | - |
-| Score (+) |  | 40 | 41 |  | 33 | 28 |
+| Space | 1 | - | - | Datum | + | - |
+| Score (+) |  | 40 | 41 |  | 27 | 28 |
 | Score (-) |  | -6 | -13 |  | -11 | -10 |
-| Total |   |34 | 28 | 0 | 22 | 18 |
+| Total |   |34 | 28 | 0 | 16 | 18 |
 
 
 ----
