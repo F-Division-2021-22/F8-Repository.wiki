@@ -16,11 +16,11 @@
                         Table 1.1
 | SI.no | Questions | Answer | Objective/Function/Constraints |
 | 01. | Should the machine be automatic or manual | The machine should be the automatic | Objective |
-| 02. | Machine user should be friendly | Yes | Objective | 
+| 02. | Machine use should be friendly | Yes | Objective | 
 | 03. | Machine should be portable or fixed | Machine should be portable | Objective |
 | 04. | Cost of the machine | Within 4000rs | Constraints |
 | 05. | What should be the size of the machine | It is 4*3(feet) | Constraints |
-| 06. | On what will it works |  EV | Constraints |
+| 06. | On what will it works |  Electric | Constraints |
 | 07. | How much ball it contains in the container | Maximum 8 to 10 | Objective |
 | 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
 | 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
@@ -45,7 +45,7 @@
          Table 1.2
 | SI.no | Observation | Requirements |
 | 01. | Weight of the machine | It should be carried and transportable |
-| 02. | No. of Operations | The machine should work for 10 times |
+| 02. | No. of Operations | The machine should work for up to 6 hours |
 | 03. | Cost of the machine | Machine can be prepared by less budget |
 | 04. | No. of balls throughs | The machine should be throw 5 Balls per minute |
 | 05. | Materials to be used | Light weighted and Non-toxic materials |
