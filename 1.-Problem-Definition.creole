@@ -43,12 +43,12 @@
 
 ----
          Table 1.2
-| SI.no | Observation | Requirements |
-| 01. | Weight of the machine | It should be carried and transportable |
-| 02. | No. of Operations | The machine should work for up to 6 hours |
-| 03. | Cost of the machine | Machine can be prepared under 3000rs |
-| 04. | No. of balls throw | The machine should be throw the balls as per container carries |
-| 05. | Materials to be used | Light weighted and Non-toxic materials |
+| SI.no | Observation | Functions\Objectives\constraints |
+| 01. | Weight of the machine | It should be carried and transportable | Function |
+| 02. | No. of Operations per minute | The machine should throw the n no. of balls per minute | Constraints | 
+| 03. | Cost of the machine | Machine can be prepared under 3000rs | Constraints |
+| 04. | No. of balls throw | The machine should be throw the balls as per container carries | Objective |
+| 05. | Materials to be used | Light weighted and Non-toxic materials | Constraints |
 
 ----
  
