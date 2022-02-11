@@ -35,15 +35,14 @@
 
 ----
 
- "The machine will be semi-automatic table tennis launcher machine. Machine will be used friendly and it should be transportable. The machine should cost up to 4000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is overed."                                    
-
-----
+ "The machine will be semi-automatic table tennis launcher machine. Machine will be convenient and it should be portable. The machine should cost up to 3000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is throwed ."                                    
+ 
 
 **1.2) Basic Survey And Requirements **
 
 ----
          Table 1.2
-| SI.no | Observation | Functions\Objectives\constraints |
+| SI.no | Observation | Functions \ Objectives \ constraints |
 | 01. | Weight of the machine | It should be carried and transportable | Function |
 | 02. | No. of Operations per minute | The machine should throw the n no. of balls per minute | Constraints | 
 | 03. | Cost of the machine | Machine can be prepared under 3000rs | Constraints |
