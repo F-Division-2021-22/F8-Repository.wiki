@@ -21,7 +21,7 @@ Table 1.1
 
 ----
 a) Design 1
- | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220129-WA0004.jpg|]] |
+ | [[![project_design jepeg](https://user-images.githubusercontent.com/97152231/154507771-8f603c4e-ed89-476c-b9b8-358d0cb21244.jpeg)|]] |
 
 ----
 b) Design 2
@@ -68,7 +68,7 @@ Table 1.2
  
 ----
 
- | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220129-WA0004.jpg|]] |
+ | [[![project_design jepeg](https://user-images.githubusercontent.com/97152231/154507771-8f603c4e-ed89-476c-b9b8-358d0cb21244.jpeg)|]] |
 
 
 
