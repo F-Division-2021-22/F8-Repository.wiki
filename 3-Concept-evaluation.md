@@ -1,4 +1,4 @@
-3.1)// Weightage Of the Objectives //
+3.1)// Assigning weights to prioritised Objectives //
 
 
 ----
