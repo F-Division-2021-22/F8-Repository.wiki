@@ -1,4 +1,4 @@
-3.1)// Assigning weights to prioritised Objectives //
+3.1)// Assigning weights to prioritised obejectives. //
 
 
 ----
@@ -20,32 +20,30 @@ Table 1.1
 
 
 ----
-a) Design 1
+a) DESIGN IDEA 1 
  | [[![project_design jepeg](https://user-images.githubusercontent.com/97152231/154507771-8f603c4e-ed89-476c-b9b8-358d0cb21244.jpeg)|]] |
 
 ----
-b) Design 2
+b) DESIGN IDEA 2
 | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220129-WA0005.jpg|]] |
 
 ----
-c) Design 3
+c) DESIGN IDEA 3
 | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/IMG-20220129-WA0007.jpg|]] | 
 
 ----
-d) Design 4
+d) DESIGN IDEA 4
 | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/77777777.jpg|]] |
 
 ----
-d) Design 5
+d) DESIGN IDEA 5
 | [[https://github.com/F-Division-2021-22/F8-Repository/blob/main/suprrrrrrrrrrit.jpg|]] |
 
 
 ----
 
-3.3) //Pugh Charts//
+3.3) //PUGH CHARTS//
 
-----
-Table 1.2 
 ----
 
 | Objectives Functions | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
@@ -64,7 +62,7 @@ Table 1.2
 ----
 
 
-3.4)// Finalized Design//
+3.4)//  SELECTED DESIGN//
  
 ----
 
