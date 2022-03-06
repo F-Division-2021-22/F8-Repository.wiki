@@ -4,7 +4,7 @@
 
 * **Need Statement**:
 
-              //PN Toys industry is interested in coming up with their new range of toys with a theme of launch or throw. Company is looking at launching or throwing automatically various items.  //
+              //NP Toys industry is interested in coming up with their new range of toys with a theme of launch or throw. Company is looking at launching or throwing automatically various items.  //
 
 
 ----
@@ -21,13 +21,13 @@
 | 04. | Cost of the machine | Within 4000rs | Constraints |
 | 05. | What should be the size of the machine | It is 4*3(feet) | Constraints |
 | 06. | On what will it works |  Electricity | Constraints |
-| 07. | How much ball it contains in the container | Maximum 8 to 10 | Objective |
-| 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
+| 07. | How many ball does container containes | Maximum 8 to 10 | Objective |
+| 08. | What type of the indicator should be used when balls gets over in the container | Buzzer/Red light | Function |
 | 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
-| 10. | What should be the color of the machine | It should be the multicolor | Constraints |
-| 11. | What is the distance of the ball will launch | It should be launch 5 to 10 meter | Function |
-| 12. | Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Objective | 
-| 13. | Does it's change the  speed | Yes it will | Objective |
+| 10. | What should be the color of the machine | It should be the multicolour | Constraints |
+| 11. |At what distance the ball will launch(in meter) | It should launch upto 5 to 10 meter | Function |
+| 12. |  Does the Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Objective | 
+| 13. | Does it's changes the  speed of throwing the ball | Yes it will | Objective |
 
 ----
 
@@ -35,7 +35,7 @@
 
 ----
 
- "The machine will be semi-automatic table tennis launcher machine. Machine will be convenient and it should be portable. The machine should cost up to 3000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is throwed ."                                    
+ "It is a semi-automatic table tennis launcher machine. Machine will be convenient and it should be portable. The machine should cost up to 4000rs and it also throws the ball in different angles and different pitches and there will be sensor fixed to indicate when ball will be throwed/launched."                                    
  
 
 **1.2) Basic Survey And Requirements **
@@ -43,10 +43,10 @@
 ----
          Table 1.2
 | SI.no | Observation | Functions \ Objectives \ constraints |
-| 01. | Weight of the machine | It should be carried and transportable | Function |
-| 02. | No. of Operations per minute | The machine should throw the n no. of balls per minute | Constraints | 
-| 03. | Cost of the machine | Machine can be prepared under 3000rs | Constraints |
-| 04. | No. of balls throw | The machine should be throw the balls as per container carries | Objective |
+| 01. | Weight of the machine | It should be of medium weight which can be easily transportable | Function |
+| 02. | No. of Operations per minute | The machine should throw  n number of balls per minute | Constraints | 
+| 03. | Cost of the machine | Machine can be prepared around 4000rs | Constraints |
+| 04. | No. of balls throw | The machine should  throw the balls as per container carries | Objective |
 | 05. | Materials to be used | Light weighted and Non-toxic materials | Constraints |
 
 ----
@@ -55,19 +55,19 @@
 
 ----
 
-Design of the semi-automatic table tennis launcher machine will be movable and  it is eco-friendly, it will throw the balls with certain angle. Machine should be done by light weighted non-toxic materials.
+Design a semi-automatic table tennis launcher machine which will be movable and  it is also eco-friendly, it will throw the balls with certain angle with a proper distance. Machine should be light weighted and portable.
 
 ----
 
 
-**1.3) Identifying Clients Objectives **
+**1.3) Identifying Clients and Objectives **
 
 ----
        Table 1.3
 | SI.no | Objectives |
 | 01. | The machine should be semi-automatic | 
 | 02. | It should be eco-friendly |
-| 03. | The machine should be movable |
+| 03. | The machine should be protable |
 
 ----
 
@@ -75,7 +75,7 @@ Design of the semi-automatic table tennis launcher machine will be movable and  
 
 ----
 
- The machine should be automatic and it is eco-friendly and also the machine can be carried and transportable. 
+ The machine should be automatic and it should be eco-friendly and also the machine should be easily carried and transportable. 
 
 ----
 
@@ -88,10 +88,10 @@ Design of the semi-automatic table tennis launcher machine will be movable and  
 | 01. | Machine should be less weighted | 
 | 02. | Size of the machine should be 4*3(feet) |
 | 03. |  Cost of the machine should be within 4000rs |
-| 04. | The should work for continuously | 
-| 05. | The machine should be throw 5 balls per/min |
+| 04. | The machine should work continuously | 
+| 05. | The machine should throw 5 balls per/min |
 | 06. | Maximum weight of machine should be less than 4kg |
-| 07. | It must be made of non-poisonous or non-toxic materials |
+| 07. | It must be ecofriendly and made of non-toxic materials |
 
 ----
 
@@ -99,7 +99,7 @@ Design of the semi-automatic table tennis launcher machine will be movable and  
 
 ----
 
-The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be under 4000rs and it work continuously, machine will throw the 5 balls per minute it is made by non-poisons or non-toxic materials. 
+The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be under 4000rs and it work continuously, machine will throw the 5 balls per minute it is ecofriendly  and made up of non-toxic materials. 
 
 ----
 
@@ -110,8 +110,8 @@ The semi-automated machine will be less weighted and the size of the machine 4*3
 | SI.no | Functions |
 | 01. | Store the ball |
 | 02. | Indicate the ball passing |
-| 03. | Machine can adjust at the the different angles |
-| 04. | changing speed |
+| 03. | Machine can  be adjust at the different angles |
+| 04. |iIt changes the speed of throwing the ball |
 
 ----
 
@@ -119,8 +119,8 @@ The semi-automated machine will be less weighted and the size of the machine 4*3
 
 ----
 
-The machine will stores the ball in containers and indicates the balls passing and it also adjust at the different angles and, it may be
-change it's speed of the ball, It can be height adjustable. It can done under 3000Rs.
+The machine will stores the ball in container and indicates the balls passing and it can also be adjusted at the different angles and it may be
+change it's speed of the ball, It's height adjustable. It can done under 3000Rs.
 
 ----
 **1.6) List of the constraints**
@@ -130,5 +130,5 @@ change it's speed of the ball, It can be height adjustable. It can done under 30
 | SI.NO | Constraints |
 | 01. | It should change it's angle |
 | 02. | It should contain the more number of balls |
-| 03. | Budget should be under 3000Rs. | 
-| 04. | It should be height adjustable |
+| 03. | Budget should be under 4000Rs. | 
+| 04. | It will adjust its height and angle|
