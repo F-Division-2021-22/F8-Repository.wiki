@@ -25,7 +25,7 @@
 | 08. | What type of the indicator should be used when balls gets over in the container | Buzzer/Red light | Function |
 | 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
 | 10. | What should be the color of the machine | It should be the multicolour | Constraints |
-| 11. |At what distance the ball will launch(in meter) | It should launch upto 5 to 10 meter | Function |
+| 11. |At what distance the ball will launch | It should launch upto 2 to 3 feet  | Function |
 | 12. |  Does the Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Objective | 
 | 13. | Does it's changes the  speed of throwing the ball | Yes it will | Objective |
 
