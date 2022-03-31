@@ -2,3 +2,5 @@
 -------
 # "I HAVE LEARNT MANY THINGS AFTER COMMING TO EXPLORATION STDIO OR THINKERING LAB SUCH AS TYPES OF SENSORS AND ACTUATORS( DC MOTOR, STEPPER MOTOR ETC)AND DIFFERENT TYPES OF MACHINES AND MANY NEW TERMS ETC"                                                                                                            -------- bhavyashree 
 -------
+# My experience in EXPLORATION is
+"Exploring our ideas and making it true to solve real world problems."                                                             -------M.ZAIN
