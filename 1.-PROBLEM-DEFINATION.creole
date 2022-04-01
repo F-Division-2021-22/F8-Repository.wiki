@@ -44,10 +44,9 @@
          Table 1.2
 | SI.no | Observation | Functions \ Objectives \ constraints |
 | 01. | Weight of the machine | It should be of medium weight which can be easily transportable | Function |
-| 02. | No. of Operations per minute | The machine should throw  n number of balls per minute | Constraints | 
+| 02. | No. of Operations per minute | The machine should throw  6-9 number of balls per minute | Constraints | 
 | 03. | Cost of the machine | Machine can be prepared around 4000rs | Constraints |
-| 04. | No. of balls throw | The machine should  throw the balls as per container carries | Objective |
-| 05. | Materials to be used | Light weighted and Non-toxic materials | Constraints |
+| 04. | Materials to be used | Light weighted and Non-toxic materials | Constraints |
 
 ----
  
@@ -55,7 +54,7 @@
 
 ----
 
-Design a semi-automatic table tennis launcher machine which will be movable and  it is also eco-friendly, it will throw the balls with certain angle with a proper distance. Machine should be light weighted and portable.
+Design a semi-automatic table tennis launcher machine which will be portablr and  it is also eco-friendly, it will throw the balls with certain angle with a proper distance. 
 
 ----
 
@@ -86,12 +85,11 @@ Design a semi-automatic table tennis launcher machine which will be movable and 
       Table 1.4
 | SI.no | Constraints |
 | 01. | Machine should be less weighted | 
-| 02. | Size of the machine should be 4*3(feet) |
-| 03. |  Cost of the machine should be within 4000rs |
-| 04. | The machine should work continuously | 
-| 05. | The machine should throw 5 balls per/min |
-| 06. | Maximum weight of machine should be less than 4kg |
-| 07. | It must be ecofriendly and made of non-toxic materials |
+| 02. |  Cost of the machine should be within 4000rs |
+| 03. | The machine should work continuously | 
+| 04. | The machine should throw 5 balls per/min |
+| 05. | Maximum weight of machine should be less than 4kg |
+| 06. | It must be ecofriendly and made of non-toxic materials |
 
 ----
 
@@ -111,7 +109,7 @@ The semi-automated machine will be less weighted and the size of the machine 4*3
 | 01. | Store the ball |
 | 02. | Indicate the ball passing |
 | 03. | Machine can  be adjust at the different angles |
-| 04. |iIt changes the speed of throwing the ball |
+| 04. | The balls are thrown at constant speed |
 
 ----
 
@@ -119,8 +117,8 @@ The semi-automated machine will be less weighted and the size of the machine 4*3
 
 ----
 
-The machine will stores the ball in container and indicates the balls passing and it can also be adjusted at the different angles and it may be
-change it's speed of the ball, It's height adjustable. It can done under 3000Rs.
+The ball are stored in container and  sensor indicates the balls passing and it can also be adjusted at the different angles and 
+ speed of the ball is constant, It's height adjustable. It can done under 4000Rs.
 
 ----
 **1.6) List of the constraints**
