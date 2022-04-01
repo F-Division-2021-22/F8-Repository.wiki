@@ -129,4 +129,4 @@ The ball are stored in container and  sensor indicates the balls passing and it 
 | 01. | It should change it's angle |
 | 02. | It should contain the more number of balls |
 | 03. | Budget should be under 4000Rs. | 
-| 04. | It will adjust its height and angle|
+
