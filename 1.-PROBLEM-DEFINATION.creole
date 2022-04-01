@@ -19,7 +19,7 @@
 | 02. | Machine should be easy to use | Yes | Constraints | 
 | 03. | Machine should be portable or fixed | Machine should be portable | Function |
 | 04. | Cost of the machine | Within 4000rs | Constraints |
-| 05. | What should be the size of the machine | It is 4*3(feet) | Constraints |
+| 05. | What should be the size of the machine | It is 1.5*3(feet) | Constraints |
 | 06. | On what will it works |  Electricity | Constraints |
 | 07. | How many ball does container containes | Maximum 8 to 10 | Objective |
 | 08. | What type of the indicator should be used when balls move out of container to pipe| IR sensor | Function |
