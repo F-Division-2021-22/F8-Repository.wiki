@@ -87,7 +87,7 @@ Design a semi-automatic table tennis launcher machine which will be portablr and
 | 01. | Machine should be less weighted | 
 | 02. |  Cost of the machine should be within 4000rs |
 | 03. | The machine should work continuously | 
-| 04. | The machine should throw 5 balls per/min |
+| 04. | The machine should throw 6 to 9 balls per/min |
 | 05. | Maximum weight of machine should be less than 4kg |
 | 06. | It must be ecofriendly and made of non-toxic materials |
 
