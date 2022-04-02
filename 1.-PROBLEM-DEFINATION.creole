@@ -97,7 +97,7 @@ Design a semi-automatic table tennis launcher machine which will be portablr and
 
 ----
 
-The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be under 4000rs and it work continuously, machine will throw the 5 balls per minute it is ecofriendly  and made up of non-toxic materials. 
+The semi-automated machine will be less weighted and the size of the machine 1.5*3(feet). The cost of the machine will be under 4000rs and it work continuously, machine will throw the 5 balls per minute it is ecofriendly  and made up of non-toxic materials. 
 
 ----
 
