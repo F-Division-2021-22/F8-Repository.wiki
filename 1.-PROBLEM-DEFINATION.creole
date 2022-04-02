@@ -27,7 +27,7 @@
 | 10. | What should be the color of the machine | It should be the multicolour | Constraints |
 | 11. |At what distance the ball will launch | It should launch upto 2 to 3 feet  | Function |
 | 12. |  Does the Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Objective | 
-| 13. | Does it's changes the  speed of throwing the ball |  NO balls are thrown at constant speed | Objective |
+| 13. | Does it's changes the  speed of throwing the ball |  NO balls are thrown at constant speed | Function |
 
 ----
 
