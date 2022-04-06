@@ -54,7 +54,7 @@
 
 ----
 
-Design a semi-automatic table tennis launcher machine which will be portablr and  it is also eco-friendly, it will throw the balls with certain angle with a proper distance. 
+Design a semi-automatic table tennis launcher machine which will be portable and  it is also eco-friendly, it will throw the balls with certain angle with a proper distance. 
 
 ----
 
